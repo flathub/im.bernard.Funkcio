@@ -1,9 +1,9 @@
-flit-core
-meson-python
+# Use the following command to regenerate the Python modules
+# flatpak-pip-generator -r requirements.txt -o python3-modules --runtime=org.gnome.Sdk//51 --prefer-wheels=numpy,scipy
+
 tomli
 pyproject-metadata
 numpy>=1.16.0
-pybind11
 pythran
 setuptools-scm
 scipy
